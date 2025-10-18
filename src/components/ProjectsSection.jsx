@@ -3,22 +3,22 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
+    title: "Ditigal Marketing Landing Page",
     description: "A beautiful landing page app using React and Tailwind.",
     image: "/projects/project1.png",
     tags: ["React", "TailwindCSS", "Supabase"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "#https://github.com/valcode28/task3website.git",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Val-movies website",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "Discover Your next favorite movies .",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
+    tags: ["React", "TailwindCSS", "TypeScript"],
     demoUrl: "#",
-    githubUrl: "#",
+    githubUrl: "#https://github.com/valcode28/val-movies.git",
   },
   {
     id: 3,
@@ -26,7 +26,7 @@ const projects = [
     description:
       "Full-featured e-commerce platform with user authentication and payment processing.",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
+    tags: ["React", "TailwindCSS", "TypeScript"],
     demoUrl: "#",
     githubUrl: "#",
   },
@@ -100,7 +100,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/valcode28"
           >
             Check My Github <ArrowRight size={16} />
           </a>

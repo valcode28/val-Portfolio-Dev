@@ -12,20 +12,19 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Passionate Frontend Web Developer & Tech Creator
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
+              With over 2 years of experience in web development, I specialize
               in creating responsive, accessible, and performant web
               applications using modern technologies.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              I'm passionate about developing elegant solutions to complex
+              problems, and I'm always learning new technologies and
+              strategies to stay at the ahead of the constantly changing web landscape.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -35,11 +34,19 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href=""
+                href="https://mail.google.com/mail/u/0?ui=2&ik=33e03d355b&attid=0.1&permmsgid=msg-a:r-7899250431448069498&th=199f7eea32ad907e&view=att&disp=inline&realattid=A2C2D909-D840-4591-A450-711D74161B4D&zw"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
               </a>
+
+              <a
+                href="https://mail.google.com/mail/u/0?ui=2&ik=33e03d355b&attid=0.1&permmsgid=msg-a:r-7721725835683721149&th=199f7d90c9e5dcc3&view=att&disp=inline&realattid=6B75968D-5DC4-4BFF-BE9B-34086AAB4632&zw"
+                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+              >
+                Download Resume
+              </a>
+
             </div>
           </div>
 
